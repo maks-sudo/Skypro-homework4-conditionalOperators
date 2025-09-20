@@ -4,18 +4,13 @@ public class Main {
     public static void main(String[] args) {
 
         // Задание 1
+
         int age = 30;
         int ageOfMajority = 18;
 
-        if (age >= ageOfMajority)
-        {
+        if (age >= ageOfMajority) {
             System.out.println("Если возраст человека равен " + age + ", то он совершеннолетний");
-        }
-
-        age = 15;
-
-        if (age < ageOfMajority)
-        {
+        } else {
             System.out.println("Если возраст человека равен " + age + ", он не достиг совершеннолетия, нужно немного подождать");
         }
 
@@ -25,33 +20,23 @@ public class Main {
         int temperature = -20;
         int temperatureLimit = 5;
 
-        if (temperature <= temperatureLimit)
-        {
+        if (temperature <= temperatureLimit) {
             System.out.println("На улице " + temperature + " градусов, нужно надеть шапку");
         }
-
-        temperature = 10;
-
-        if (temperature > temperatureLimit)
-        {
+        else {
             System.out.println("На улице " + temperature + " градусов, можно идти без шапки");
         }
 
 
         // Задание 3
 
-        int speed = 80;
+        int speed = 50;
         int speedLimit = 60;
 
-        if (speed > speedLimit)
-        {
+        if (speed > speedLimit) {
             System.out.println("Если скорость " + speed + ", то придется заплатить штраф");
         }
-
-        speed = 45;
-
-        if (speed <= speedLimit)
-        {
+        else {
             System.out.println("Если скорость " + speed + ", то можно ездить спокойно");
         }
 
@@ -60,29 +45,25 @@ public class Main {
 
         age = 3;
 
-        if (age > 2 && age <= 6)
-        {
+        if (age > 2 && age <= 6) {
             System.out.println("Если возраст человека равен " + age + ", то ему нужно ходить в детский сад");
         }
 
         age = 8;
 
-        if (age >= 7 && age <= 17)
-        {
+        if (age >= 7 && age <= 17) {
             System.out.println("Если возраст человека равен " + age + ", то ему нужно ходить в школу.");
         }
 
         age = 22;
 
-        if (age >= 18 && age <= 24)
-        {
+        if (age >= 18 && age <= 24) {
             System.out.println("Если возраст человека равен " + age + ", то его место в университете.");
         }
 
         age = 29;
 
-        if (age > 24)
-        {
+        if (age > 24) {
             System.out.println("Если возраст человека равен " + age + ", то ему пора ходить на работу.");
         }
 
@@ -91,22 +72,19 @@ public class Main {
 
         age = 3;
 
-        if (age < 5)
-        {
+        if (age < 5) {
             System.out.println("Если возраст ребенка равен " + age + ", то ему нельзя кататься на аттракционе.");
         }
 
         age = 11;
 
-        if (age >= 5 && age <= 14)
-        {
+        if (age >= 5 && age <= 14) {
             System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься на аттракционе в сопровождении взрослого.");
         }
 
         age = 16;
 
-        if (age > 14)
-        {
+        if (age > 14) {
             System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься на аттракционе без сопровождения взрослого.");
         }
 
@@ -115,20 +93,14 @@ public class Main {
 
         int wagonCapacity = 102;
         int seatingPlaces = 60;
-        int standingPlaces = wagonCapacity - seatingPlaces;
 
         int occupiedSeats = 90;
 
-        if(occupiedSeats < seatingPlaces)
-        {
+        if (occupiedSeats <= seatingPlaces) {
             System.out.println("В вагоне есть свободные сидячие места.");
-        }
-        else if ( occupiedSeats > seatingPlaces && occupiedSeats <= wagonCapacity)
-        {
+        } else if (occupiedSeats > seatingPlaces && occupiedSeats <= wagonCapacity) {
             System.out.println("Все сидячие места в вагоне заняты, но есть свободные стоячие.");
-        }
-        else if (occupiedSeats > wagonCapacity)
-        {
+        } else if (occupiedSeats > wagonCapacity) {
             System.out.println("Все места в вагоне заняты.");
         }
 
@@ -141,8 +113,7 @@ public class Main {
 
         int biggestNumber;
 
-        if(one > two && one > three)
-        {
+        if (one > two && one > three) {
             biggestNumber = one;
         } else if (two > one && two > three) {
             biggestNumber = two;
